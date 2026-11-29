@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <strong>Desarrollador Backend Junior</strong> · Java · Spring Boot · PostgreSQL · R2DBC · Flyway
+  <strong>Desarrollador Backend</strong> · Java · Spring Boot · PostgreSQL · R2DBC · Flyway
 </p>
 
 <p align="center">
