@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://dev.jimsimrodev.uk">
-    <img src="https://res.cloudinary.com/dzngz770f/image/upload/v1798497761/Retrato_anime_3D_con_camiseta_AMIRI_1_ujrnwm.png" alt="Jimmis J Simanca — Backend Developer Java & Spring Boot" width="300" style="border:0; border-radius:0; box-shadow:0 4px 24px rgba(0,0,0,0.4);">
+    <img src="https://res.cloudinary.com/dzngz770f/image/upload/v1798561353/Retrato_anime_3D_lw6ggh.png" alt="Jimmis J Simanca — Backend Developer Java & Spring Boot" width="300" style="border:0; border-radius:0; box-shadow:0 4px 24px rgba(0,0,0,0.4);">
   </a>
 </p>
 
